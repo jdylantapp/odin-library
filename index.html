@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <div class="container">
+
+        <div class="header">
+            <div class="header-logo"></div>
+            <div class="header-title">Library</div>
+        </div>
+
+        <dialog closedby="any" class="pop-up">
+            <div class="form-div">
+                <p class="form-title">Add New Book</p>
+                <form method="dialog" id="add-book">
+                    <p>
+                        <input type="text" id="new-title" name="name" placeholder="Title" required>
+                    </p>
+                    <p>
+                        <input type="text" id="new-author" name="author" placeholder="Author">
+                    </p>
+                    <p>
+                        <input type="number" id="new-pages" name="pages" placeholder="Pages">
+                    </p>
+                    <p class="read-label">
+                        <label for="read-check">Have you read this?</label>
+                        <input type="checkbox" id="read-check" name="read">
+                    </p>
+                </form>
+                <input type="submit" form="add-book" value="Add Book">
+            </div>
+        </dialog>
+    
+        <div class="main-container">
+            <button class="add">+ Add Book</button>
+            <div class="books-grid">
+
+            </div>
+        </div>
+    
+        <div class="footer">
+            <div>Copyright 2025 jdylantapp</div>
+            <a href="https://github.com/jdylantapp/odin-library">
+                <div class="git-logo" href="https://github.com/jdylantapp/odin-library"></div>
+            </a>
+        </div>
+
+    </div>
+</body>
+</html>

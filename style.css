@@ -1,0 +1,220 @@
+
+html, body {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-color: rgb(25, 25, 25);
+}
+
+.container {
+    min-height: 100vh;
+    display: grid;
+    grid-template-rows: 81px auto 45px;
+}
+
+.header {
+    border-bottom: 1px solid rgb(40, 40, 40);
+    box-shadow: 0px 3px 15px rgb(15, 15, 15);
+    width: 100%;
+    height: 80px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+    background-color: rgb(40, 40, 40);
+}
+
+.header-logo {
+    background-image: url('./icons/book-shelf.svg');
+    background-size: contain;
+    background-repeat: no-repeat;
+    height: 70px;
+    width: 70px;
+    filter:invert(90%)
+    
+}
+
+.header-title {
+    font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    font-weight: bolder;
+    font-size: 40px;
+    color: rgb(222, 222, 222);
+}
+
+.main-container {
+    display: grid;
+    grid-template-rows: 150px auto;
+    justify-items: center;
+    row-gap: 5px;
+}
+
+.add {
+    height: 60px;
+    width: 180px;
+    background-color: rgb(40, 40, 40);
+    color: rgb(222, 222, 222);
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    font-size: 25px;
+    margin-top: 40px;
+    border: 2px solid black;
+    border-radius: 10px;
+    transition: 0.3s;
+    
+}
+
+.add:hover {
+    cursor: pointer;
+    background-color: rgb(186, 186, 186);
+    color: rgb(40, 40, 40);
+}
+
+dialog {
+    width: 300px;
+    height: 350px;
+    border-radius: 20px;
+    background-color: rgb(40, 40, 40);
+    border: 1px solid rgb(40, 40, 40);
+}
+
+dialog:open::backdrop {
+    background-color: rgba(0, 0, 0, 0.5);
+}
+
+.form-div {
+    display:flex;
+    flex-direction: column;
+    height: 350px;
+    justify-content: center;
+    align-items: center;
+}
+
+.form-title {
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    font-size: 30px;
+    font-weight: bold;
+    margin-bottom: 5px;
+    color: rgb(186, 186, 186);
+}
+
+input {
+    height: 30px;
+    border-radius: 15px;
+    padding-left: 15px;
+    border: 1px solid rgb(40, 40, 40);
+    font-size: 15px;
+}
+
+label {
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    font-weight: bold;
+    color: rgb(186, 186, 186);
+    font-size: 20px;
+}
+
+.read-label {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+input[type="checkbox"] {
+    accent-color: rgb(40, 40, 40);
+    width: 25px;
+    height: 25px;
+}
+
+input[type="submit"] {
+    background-color: rgb(186, 186, 186);
+    color: rgb(40, 40, 40);
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    font-size: 20px;
+    font-weight: bold;
+    width: 150px;
+    height: 150px;
+    text-align: center;
+    margin-top: 20px;
+}
+
+.books-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 250px);
+    width: 100%;
+    max-width: 1200px;
+    justify-content: center;
+    gap: 25px;
+    margin-bottom: 24px;
+    margin-top: 5px;
+}
+
+.book-card {
+    border: 1px solid rgb(50, 50, 50);
+    height: 250px;
+    width: 250px;
+    display: grid;
+    grid-template-rows: repeat(5, minmax(0,1fr));
+    place-items: center;
+    background-color:  rgb(50, 50, 50);
+    color: rgb(222, 222, 222);
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    font-size: 20px;
+    box-shadow: 3px 3px 8px  rgb(86, 86, 86);
+    border-radius: 10px;
+}
+
+.read-button {
+    border: 1px solid rgb(222, 222, 222);
+    border-radius: 10px;
+    padding: 5px 0px;
+    width: 125px;
+    text-align: center;
+    background-color: rgb(40, 40, 40);
+    transition: 0.3s;
+}
+
+.remove-button {
+    border: 1px solid rgb(222, 222, 222);
+    border-radius: 10px;
+    padding: 5px 0px;
+    width: 125px;
+    text-align: center;
+    background-color: rgb(40, 40, 40);
+    transition: 0.3s;
+}
+
+.remove-button:hover, .read-button:hover {
+    background-color: rgb(222, 222, 222);
+    color: rgb(40, 40, 40);
+    cursor: pointer;
+    border: 1px solid rgb(40, 40, 40);
+}
+
+.footer {
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    color:  rgb(222, 222, 222);
+    background-color: rgb(25, 25, 25);
+    font-size: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    width: 100%;
+    padding-bottom: 10px;
+
+}
+
+.git-logo {
+    background-image: url('./icons/github.svg');
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+    filter: invert(90%);
+    height: 30px;
+    width: 30px;
+    transition: transform 0.3s ease-in-out;
+}
+
+.git-logo:hover {
+    transform: rotate(360deg);
+}
